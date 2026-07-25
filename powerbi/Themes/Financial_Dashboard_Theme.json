@@ -1,0 +1,40 @@
+{
+  "name": "Financial Market Dashboard Dark",
+  "dataColors": [
+    "#3B82F6",
+    "#A855F7",
+    "#F97316",
+    "#22C55E",
+    "#EAB308",
+    "#14B8A6",
+    "#38BDF8",
+    "#F472B6"
+  ],
+  "background": "#0B1220",
+  "backgroundLight": "#131B2E",
+  "backgroundNeutral": "#1E293B",
+  "foreground": "#F8FAFC",
+  "foregroundNeutralSecondary": "#94A3B8",
+  "foregroundNeutralTertiary": "#64748B",
+  "tableAccent": "#3B82F6",
+  "good": "#22C55E",
+  "bad": "#EF4444",
+  "neutral": "#EAB308",
+  "maximum": "#3B82F6",
+  "center": "#94A3B8",
+  "minimum": "#0B1220",
+  "textClasses": {
+    "callout": { "fontSize": 32, "fontFace": "Segoe UI Semibold", "color": "#F8FAFC" },
+    "title": { "fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#F8FAFC" },
+    "header": { "fontSize": 24, "fontFace": "Segoe UI Semibold", "color": "#F8FAFC" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#94A3B8" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#131B2E" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#1E293B" } }, "radius": 8 }]
+      }
+    }
+  }
+}
